@@ -1,6 +1,6 @@
 # Awesome Industry AI Alternatives & Excel Templates (2026)
 
-Curated, live-verified **free & permissive open-source AI replacements** (`MIT` / `Apache-2.0` / `BSD`), **editable Excel business worksheets**, and **64+ fill-in-the-blank production prompts** across **33 traditional industries** (**54 playbooks**, updated `2026-12-24`).
+Curated, live-verified **free & permissive open-source AI replacements** (`MIT` / `Apache-2.0` / `BSD`), **editable Excel business worksheets**, and **64+ fill-in-the-blank production prompts** across **36 traditional industries** (**57 playbooks**, updated `2026-12-24`).
 
 - **English Portal & Free `.ZIP` Excel Workbooks**: https://global.aichart.work/
 - **中文站（传统行业免费 AI 平替 + Excel 业务底表 / 夸克网盘直存）**: https://hub.aichart.work/
@@ -82,6 +82,10 @@ Curated, live-verified **free & permissive open-source AI replacements** (`MIT` 
 - **[2026 SME AR Dunning Scripts & Budget Excel Template](guides/finance-accounting-3.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/finance-accounting-3/) · [Free `.zip`](https://global.aichart.work/files/finance-accounting-3-en-pack.zip) · [中文版：《2026应收账款催收话术与预算编制Excel模板》](https://hub.aichart.work/compare/finance-accounting-3) (`64 prompts`)
 - **[2026 VAT Invoice Batch Verification: Free Excel & AI Pack](guides/finance-accounting-4.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/finance-accounting-4/) · [Free `.zip`](https://global.aichart.work/files/finance-accounting-4-en-pack.zip) · [中文版：《2026增值税进项发票批量查验Excel模板与免费工具》](https://hub.aichart.work/compare/finance-accounting-4) (`64 prompts`)
 
+### fitness-wellness · fitness-wellness ([EN Hub](https://global.aichart.work/industry/fitness-wellness/) | [中文专题](https://hub.aichart.work/industry/fitness-wellness))
+
+- **[Free 12-Week Training Roadmap Excel Template & AI Tools (2026)](guides/fitness-wellness-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/fitness-wellness-1/) · [Free `.zip`](https://global.aichart.work/files/fitness-wellness-1-en-pack.zip) · [中文版：《2026 健身私教体测课后12周训练规划书 Excel模板与免费AI工具》](https://hub.aichart.work/compare/fitness-wellness-1) (`65 prompts`)
+
 ### foreign-trade-b2b · foreign-trade-b2b ([EN Hub](https://global.aichart.work/industry/foreign-trade-b2b/) | [中文专题](https://hub.aichart.work/industry/foreign-trade-b2b))
 
 - **[2026 LinkedIn Procurement Outreach Scripts: Free AI Pack](guides/foreign-trade-b2b-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/foreign-trade-b2b-1/) · [Free `.zip`](https://global.aichart.work/files/foreign-trade-b2b-1-en-pack.zip) · [中文版：《2026外贸LinkedIn采购总监开发信话术模板》](https://hub.aichart.work/compare/foreign-trade-b2b-1) (`64 prompts`)
@@ -114,6 +118,10 @@ Curated, live-verified **free & permissive open-source AI replacements** (`MIT` 
 
 - **[2026 Contract Review: Free AI Prompts for MSA/SOW Traps](guides/legal-contract-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/legal-contract-1/) · [Free `.zip`](https://global.aichart.work/files/legal-contract-1-en-pack.zip) · [中文版：《2026法务合同审查十大陷阱排查提示词模板》](https://hub.aichart.work/compare/legal-contract-1) (`65 prompts`)
 
+### logistics-freight · logistics-freight ([EN Hub](https://global.aichart.work/industry/logistics-freight/) | [中文专题](https://hub.aichart.work/industry/logistics-freight))
+
+- **[2026 Freight Forwarding Quote Terms & Vessel Delay Email Templates + Free AI Tools](guides/logistics-freight-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/logistics-freight-1/) · [Free `.zip`](https://global.aichart.work/files/logistics-freight-1-en-pack.zip) · [中文版：《2026 货代双清包税报价条款与船期延误预警邮件模板及免费AI工具》](https://hub.aichart.work/compare/logistics-freight-1) (`65 prompts`)
+
 ### manufacturing-factory · manufacturing-factory ([EN Hub](https://global.aichart.work/industry/manufacturing-factory/) | [中文专题](https://hub.aichart.work/industry/manufacturing-factory))
 
 - **[2026 Factory 8D Report Templates: Free Excel & AI Tools](guides/manufacturing-factory-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/manufacturing-factory-1/) · [Free `.zip`](https://global.aichart.work/files/manufacturing-factory-1-en-pack.zip) · [中文版：《2026制造业8D报告Excel模板与免费AI工具》](https://hub.aichart.work/compare/manufacturing-factory-1) (`64 prompts`)
@@ -141,6 +149,10 @@ Curated, live-verified **free & permissive open-source AI replacements** (`MIT` 
 ### project-management · project-management ([EN Hub](https://global.aichart.work/industry/project-management/) | [中文专题](https://hub.aichart.work/industry/project-management))
 
 - **[2026 WBS Breakdown & RAID Risk Register Excel Template](guides/project-management-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/project-management-1/) · [Free `.zip`](https://global.aichart.work/files/project-management-1-en-pack.zip) · [中文版：《2026项目WBS三级拆解与RAID风险登记册Excel模板》](https://hub.aichart.work/compare/project-management-1) (`64 prompts`)
+
+### property-community · property-community ([EN Hub](https://global.aichart.work/industry/property-community/) | [中文专题](https://hub.aichart.work/industry/property-community))
+
+- **[Free Property Resident Notice Templates & AI Tools (2026)](guides/property-community-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/property-community-1/) · [Free `.zip`](https://global.aichart.work/files/property-community-1-en-pack.zip) · [中文版：《2026 物业停水停电与台风防汛业主通知模板：免费AI平替与Excel台账》](https://hub.aichart.work/compare/property-community-1) (`65 prompts`)
 
 ### real-estate-agency · real-estate-agency ([EN Hub](https://global.aichart.work/industry/real-estate-agency/) | [中文专题](https://hub.aichart.work/industry/real-estate-agency))
 
