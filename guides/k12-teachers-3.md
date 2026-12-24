@@ -1,6 +1,6 @@
-# 2026 K-12 Parent-Teacher WeChat Communication: Paid SaaS vs Free AI Tools
+# 2026 K-12 Parent-Teacher WeChat Scripts: Free AI Tools
 
-> **中文对照 / Chinese Edition**: [2026中小学班主任家校微信沟通：付费SaaS与免费平替选型评测](https://hub.aichart.work/compare/k12-teachers-3)  
+> **中文对照 / Chinese Edition**: [2026班主任家校微信沟通话术模板与免费AI工具](https://hub.aichart.work/compare/k12-teachers-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/k12-teachers/) · [中文行业目录](https://hub.aichart.work/industry/k12-teachers) · **Updated**: `2026-12-11`
 
 ## Quick Links & Free Excel Playbooks

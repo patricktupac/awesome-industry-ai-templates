@@ -1,6 +1,6 @@
-# 2026 Pinduoduo & Taobao Hero Copy Storyboards: Paid SaaS vs Free AI Tools
+# 2026 Pinduoduo & Taobao Hero Copy Scripts: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026拼多多淘宝主图详情页文案脚本：商业SaaS与免费平替实测](https://hub.aichart.work/compare/domestic-ecommerce-1)  
+> **中文对照 / Chinese Edition**: [2026拼多多淘宝主图详情页文案脚本模板](https://hub.aichart.work/compare/domestic-ecommerce-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/domestic-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/domestic-ecommerce) · **Updated**: `2026-12-12`
 
 ## Quick Links & Free Excel Playbooks

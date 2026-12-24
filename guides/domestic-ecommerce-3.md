@@ -1,6 +1,6 @@
-# 2026 E-Commerce Cart Recovery & Negative Review Playbooks: Paid SaaS vs Free AI
+# 2026 E-Commerce Cart Recovery & Review Reply Scripts
 
-> **中文对照 / Chinese Edition**: [2026电商客服催付挽单与中差评公关：付费SaaS对比免费平替](https://hub.aichart.work/compare/domestic-ecommerce-3)  
+> **中文对照 / Chinese Edition**: [2026电商客服催付挽单与中差评公关话术模板](https://hub.aichart.work/compare/domestic-ecommerce-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/domestic-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/domestic-ecommerce) · **Updated**: `2026-12-13`
 
 ## Quick Links & Free Excel Playbooks

@@ -1,6 +1,6 @@
-# 2026 Live Clip Batch Editing & Title Generation: Paid SaaS vs Free Alternatives
+# 2026 Live Clip Batch Editing & Title Prompts: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026直播切片批量剪辑与标题生成：商业SaaS与免费平替实测选型](https://hub.aichart.work/compare/domestic-ecommerce-4)  
+> **中文对照 / Chinese Edition**: [2026直播切片批量剪辑与标题生成提示词模板](https://hub.aichart.work/compare/domestic-ecommerce-4)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/domestic-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/domestic-ecommerce) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

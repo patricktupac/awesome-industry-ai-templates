@@ -1,6 +1,6 @@
-# 2026 SCI Literature Synthesis Matrix: Paid SaaS vs Free Alternatives
+# 2026 SCI Literature Review Matrix: Free AI & Excel Pack
 
-> **中文对照 / Chinese Edition**: [2026 几十篇SCI文献矩阵提炼：付费SaaS与免费平替实测选型](https://hub.aichart.work/compare/academic-research-1)  
+> **中文对照 / Chinese Edition**: [2026几十篇SCI文献矩阵提炼免费AI工具与Excel模板](https://hub.aichart.work/compare/academic-research-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/academic-research/) · [中文行业目录](https://hub.aichart.work/industry/academic-research) · **Updated**: `2026-12-15`
 
 ## Quick Links & Free Excel Playbooks

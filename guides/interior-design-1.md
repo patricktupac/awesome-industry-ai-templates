@@ -1,6 +1,6 @@
-# 2026 Homeowner Intake & Concept Narrative: Paid SaaS vs Free Alternatives
+# 2026 Homeowner Intake & Concept Narrative: Free AI Prompts
 
-> **中文对照 / Chinese Edition**: [2026毛坯房访谈与平面说明词：商业SaaS vs 免费平替实测](https://hub.aichart.work/compare/interior-design-1)  
+> **中文对照 / Chinese Edition**: [2026毛坯房访谈与平面说明词话术模板](https://hub.aichart.work/compare/interior-design-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/interior-design/) · [中文行业目录](https://hub.aichart.work/industry/interior-design) · **Updated**: `2026-12-22`
 
 ## Quick Links & Free Excel Playbooks

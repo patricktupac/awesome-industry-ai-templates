@@ -1,6 +1,6 @@
-# 2026 SME AR Aging Dunning & Budget Workbook: Paid SaaS vs Free Tools
+# 2026 SME AR Dunning Scripts & Budget Excel Template
 
-> **中文对照 / Chinese Edition**: [2026中小企业应收账款催收与预算编制：付费SaaS与免费工具实测](https://hub.aichart.work/compare/finance-accounting-3)  
+> **中文对照 / Chinese Edition**: [2026应收账款催收话术与预算编制Excel模板](https://hub.aichart.work/compare/finance-accounting-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/finance-accounting/) · [中文行业目录](https://hub.aichart.work/industry/finance-accounting) · **Updated**: `2026-12-13`
 
 ## Quick Links & Free Excel Playbooks

@@ -1,6 +1,6 @@
-# Insurance Policy Translation 2026: Paid SaaS vs Free AI Tools
+# 2026 Insurance Policy Translation: Free AI Prompt Templates
 
-> **中文对照 / Chinese Edition**: [2026保险条款翻译：商业SaaS与免费AI平替实测](https://hub.aichart.work/compare/insurance-advisor-1)  
+> **中文对照 / Chinese Edition**: [2026保险条款翻译提示词模板与免费AI工具](https://hub.aichart.work/compare/insurance-advisor-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/insurance-advisor/) · [中文行业目录](https://hub.aichart.work/industry/insurance-advisor) · **Updated**: `2026-12-23`
 
 ## Quick Links & Free Excel Playbooks

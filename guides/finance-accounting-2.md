@@ -1,6 +1,6 @@
-# 2026 Executive P&L & Cash-Flow Variance Memo: Paid SaaS vs Free Alternatives
+# 2026 P&L & Cash-Flow Variance Memo: Free Excel & AI Pack
 
-> **中文对照 / Chinese Edition**: [2026老板月度利润现金流异常分析：付费SaaS与免费平替选型评测](https://hub.aichart.work/compare/finance-accounting-2)  
+> **中文对照 / Chinese Edition**: [2026老板月度利润现金流异常分析Excel模板](https://hub.aichart.work/compare/finance-accounting-2)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/finance-accounting/) · [中文行业目录](https://hub.aichart.work/industry/finance-accounting) · **Updated**: `2026-12-11`
 
 ## Quick Links & Free Excel Playbooks

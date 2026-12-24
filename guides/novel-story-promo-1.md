@@ -1,6 +1,6 @@
-# 2026 Fiction Writing & Booktok Promo: Paid SaaS vs Free Alternatives for Opening 3-Chapter Hook Outline & Character Arc Bible
+# 2026 Fiction Opening 3-Chapter Outline: Free AI Prompts
 
-> **中文对照 / Chinese Edition**: [2026网文黄金三章细纲与人物弧光：商业SaaS vs 免费平替](https://hub.aichart.work/compare/novel-story-promo-1)  
+> **中文对照 / Chinese Edition**: [2026网文黄金三章细纲与人物弧光提示词模板](https://hub.aichart.work/compare/novel-story-promo-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/novel-story-promo/) · [中文行业目录](https://hub.aichart.work/industry/novel-story-promo) · **Updated**: `2026-12-21`
 
 ## Quick Links & Free Excel Playbooks

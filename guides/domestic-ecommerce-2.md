@@ -1,6 +1,6 @@
-# 2026 Douyin Live Flash-Sale Script: Paid SaaS vs Free Alternatives
+# 2026 Douyin Live Flash-Sale Scripts: Free AI Templates
 
-> **中文对照 / Chinese Edition**: [2026抖音直播憋单起号话术：付费SaaS与免费平替选型评测](https://hub.aichart.work/compare/domestic-ecommerce-2)  
+> **中文对照 / Chinese Edition**: [2026抖音直播憋单起号话术模板与免费AI工具](https://hub.aichart.work/compare/domestic-ecommerce-2)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/domestic-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/domestic-ecommerce) · **Updated**: `2026-12-14`
 
 ## Quick Links & Free Excel Playbooks

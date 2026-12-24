@@ -1,6 +1,6 @@
-# 2026 Tutoring Trial-to-Paid Script AI: Paid SaaS vs Free Alternatives
+# 2026 Tutoring Trial-to-Paid Scripts: Free AI Prompt Pack
 
-> **中文对照 / Chinese Edition**: [2026教培9.9元体验课转正逼单：付费SaaS与免费平替AI选型](https://hub.aichart.work/compare/training-institution-1)  
+> **中文对照 / Chinese Edition**: [2026教培9.9元体验课转正逼单话术模板](https://hub.aichart.work/compare/training-institution-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/training-institution/) · [中文行业目录](https://hub.aichart.work/industry/training-institution) · **Updated**: `2026-12-20`
 
 ## Quick Links & Free Excel Playbooks

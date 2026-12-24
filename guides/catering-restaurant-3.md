@@ -1,6 +1,6 @@
-# Restaurant Food Cost & Margin Pricing 2026: Paid SaaS vs Free Excel Alternatives
+# 2026 Restaurant Food Cost & Margin Pricing Excel Template
 
-> **中文对照 / Chinese Edition**: [2026餐饮后厨损耗核算与毛利定价：付费SaaS vs 免费Excel平替实测](https://hub.aichart.work/compare/catering-restaurant-3)  
+> **中文对照 / Chinese Edition**: [2026餐饮后厨损耗核算与毛利定价Excel模板](https://hub.aichart.work/compare/catering-restaurant-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/catering-restaurant/) · [中文行业目录](https://hub.aichart.work/industry/catering-restaurant) · **Updated**: `2026-12-15`
 
 ## Quick Links & Free Excel Playbooks

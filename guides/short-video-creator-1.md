@@ -1,6 +1,6 @@
-# 2026 Viral Video Teardown: Paid SaaS vs Free Alternatives for Creators
+# 2026 Viral Video Teardown Prompts: Free AI Tools
 
-> **中文对照 / Chinese Edition**: [2026短视频爆款拆解：付费SaaS与免费平替选型评测](https://hub.aichart.work/compare/short-video-creator-1)  
+> **中文对照 / Chinese Edition**: [2026短视频爆款拆解提示词模板与免费AI工具](https://hub.aichart.work/compare/short-video-creator-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/short-video-creator/) · [中文行业目录](https://hub.aichart.work/industry/short-video-creator) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

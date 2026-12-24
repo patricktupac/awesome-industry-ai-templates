@@ -1,6 +1,6 @@
-# 2026 Early Childhood AI: Paid SaaS vs Free Alternatives for STEM Bedtime Stories & Phonics Tales
+# 2026 Early Childhood STEM Stories & Phonics: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026幼教早教选型：连载科学童话与自然拼读，付费SaaS对比免费平替](https://hub.aichart.work/compare/early-childhood-parenting-1)  
+> **中文对照 / Chinese Edition**: [2026幼教科学童话与自然拼读提示词模板](https://hub.aichart.work/compare/early-childhood-parenting-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/early-childhood-parenting/) · [中文行业目录](https://hub.aichart.work/industry/early-childhood-parenting) · **Updated**: `2026-12-20`
 
 ## Quick Links & Free Excel Playbooks

@@ -1,6 +1,6 @@
-# 2026 Amazon FBA Restock & Stockout Alert: Paid SaaS vs Free Tools
+# 2026 Amazon FBA Restock & Stockout Alert Excel Template
 
-> **中文对照 / Chinese Edition**: [2026亚马逊FBA补货核算：付费SaaS与免费平替实测](https://hub.aichart.work/compare/cross-border-ecommerce-4)  
+> **中文对照 / Chinese Edition**: [2026亚马逊FBA补货核算Excel模板与免费AI工具](https://hub.aichart.work/compare/cross-border-ecommerce-4)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/cross-border-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/cross-border-ecommerce) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

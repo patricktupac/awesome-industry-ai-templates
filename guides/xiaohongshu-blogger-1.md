@@ -1,6 +1,6 @@
-# Xiaohongshu Cover Headline Formulas 2026: Paid SaaS vs Free Alternatives
+# 2026 Xiaohongshu Cover Headline Formulas: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026小红书封面大字标题10公式：付费SaaS与免费平替实测选型](https://hub.aichart.work/compare/xiaohongshu-blogger-1)  
+> **中文对照 / Chinese Edition**: [2026小红书封面大字标题10公式与免费AI工具](https://hub.aichart.work/compare/xiaohongshu-blogger-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/xiaohongshu-blogger/) · [中文行业目录](https://hub.aichart.work/industry/xiaohongshu-blogger) · **Updated**: `2026-12-21`
 
 ## Quick Links & Free Excel Playbooks

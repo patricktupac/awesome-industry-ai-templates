@@ -1,6 +1,6 @@
-# 2025 Shopify Refund & Dispute Emails: Paid SaaS vs Free AI Alternatives
+# 2026 Shopify Refund & Dispute Email Templates: Free AI Tools
 
-> **中文对照 / Chinese Edition**: [2025跨境电商独立站退换货邮件：付费SaaS vs 免费AI平替实测](https://hub.aichart.work/compare/cross-border-ecommerce-3)  
+> **中文对照 / Chinese Edition**: [2026跨境电商退换货邮件模板与免费AI工具](https://hub.aichart.work/compare/cross-border-ecommerce-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/cross-border-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/cross-border-ecommerce) · **Updated**: `2026-12-11`
 
 ## Quick Links & Free Excel Playbooks

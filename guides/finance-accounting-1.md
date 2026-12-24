@@ -1,6 +1,6 @@
-# 2026 Bank-to-ERP Reconciliation: Paid SaaS vs Free Alternatives Review
+# 2026 Bank-to-ERP Reconciliation: Free Excel & AI Template
 
-> **中文对照 / Chinese Edition**: [2026银行流水与ERP往来账自动核对：付费SaaS vs 免费平替选型评测](https://hub.aichart.work/compare/finance-accounting-1)  
+> **中文对照 / Chinese Edition**: [2026银行流水与ERP往来账自动核对Excel模板](https://hub.aichart.work/compare/finance-accounting-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/finance-accounting/) · [中文行业目录](https://hub.aichart.work/industry/finance-accounting) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

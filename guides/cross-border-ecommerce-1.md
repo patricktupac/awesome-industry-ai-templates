@@ -1,6 +1,6 @@
-# Amazon 5-Bullet AI 2026: Paid SaaS vs Free/Open-Source Stack
+# Amazon 5-Bullet Copy Prompts: Free AI Stack (2026)
 
-> **中文对照 / Chinese Edition**: [2026亚马逊五点描述AI实测：付费SaaS vs 免费平替选型指南](https://hub.aichart.work/compare/cross-border-ecommerce-1)  
+> **中文对照 / Chinese Edition**: [2026亚马逊五点描述提示词模板与免费AI工具](https://hub.aichart.work/compare/cross-border-ecommerce-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/cross-border-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/cross-border-ecommerce) · **Updated**: `2026-12-12`
 
 ## Quick Links & Free Excel Playbooks

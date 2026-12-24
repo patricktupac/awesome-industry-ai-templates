@@ -1,6 +1,6 @@
-# 2026 Restaurant Douyin Group-Buy Menu & Influencer Brief: Paid SaaS vs Free Open-Source Tools
+# 2026 Restaurant Douyin Group-Buy Menu: Free AI Templates
 
-> **中文对照 / Chinese Edition**: [2026餐饮抖音团购套餐设计：商业SaaS vs 免费开源工具实操评测](https://hub.aichart.work/compare/catering-restaurant-1)  
+> **中文对照 / Chinese Edition**: [2026餐饮抖音团购套餐设计话术模板与免费工具](https://hub.aichart.work/compare/catering-restaurant-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/catering-restaurant/) · [中文行业目录](https://hub.aichart.work/industry/catering-restaurant) · **Updated**: `2026-12-13`
 
 ## Quick Links & Free Excel Playbooks

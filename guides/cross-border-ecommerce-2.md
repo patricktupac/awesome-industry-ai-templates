@@ -1,6 +1,6 @@
-# TikTok Hook Script Batching 2026: Paid SaaS vs Free Open-Source Agent Skills
+# 2026 TikTok Hook Script Prompts: Free AI Agent Templates
 
-> **中文对照 / Chinese Edition**: [2026 TikTok美区钩子脚本：Jasper vs 开源Agent批量生成选型](https://hub.aichart.work/compare/cross-border-ecommerce-2)  
+> **中文对照 / Chinese Edition**: [2026 TikTok美区钩子脚本提示词模板免费AI工具](https://hub.aichart.work/compare/cross-border-ecommerce-2)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/cross-border-ecommerce/) · [中文行业目录](https://hub.aichart.work/industry/cross-border-ecommerce) · **Updated**: `2026-12-13`
 
 ## Quick Links & Free Excel Playbooks

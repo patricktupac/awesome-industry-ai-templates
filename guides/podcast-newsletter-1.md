@@ -1,6 +1,6 @@
-# Podcast Interview Questions 2026: Paid SaaS vs Free AI Alternatives
+# 2026 Podcast Interview Questions: Free AI Prompt Templates
 
-> **中文对照 / Chinese Edition**: [2026播客犀利访谈问题单：付费SaaS与免费AI平替选型评测](https://hub.aichart.work/compare/podcast-newsletter-1)  
+> **中文对照 / Chinese Edition**: [2026播客犀利访谈问题单提示词模板免费AI工具](https://hub.aichart.work/compare/podcast-newsletter-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/podcast-newsletter/) · [中文行业目录](https://hub.aichart.work/industry/podcast-newsletter) · **Updated**: `2026-12-21`
 
 ## Quick Links & Free Excel Playbooks

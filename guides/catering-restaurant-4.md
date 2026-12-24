@@ -1,6 +1,6 @@
-# 2026 Cafe Peak-Hour Scheduling & Labor Cost: Paid SaaS vs Free Alternatives
+# 2026 Cafe Peak-Hour Scheduling & Labor Cost Excel Pack
 
-> **中文对照 / Chinese Edition**: [2026茶饮门店高峰排班与工时核算：付费SaaS vs 免费平替实测](https://hub.aichart.work/compare/catering-restaurant-4)  
+> **中文对照 / Chinese Edition**: [2026茶饮门店高峰排班与工时核算Excel模板](https://hub.aichart.work/compare/catering-restaurant-4)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/catering-restaurant/) · [中文行业目录](https://hub.aichart.work/industry/catering-restaurant) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

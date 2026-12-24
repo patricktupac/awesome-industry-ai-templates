@@ -1,6 +1,6 @@
-# 2026 WBS 3-Level Breakdown & RAID Risk Register: Paid SaaS vs Free Alternatives
+# 2026 WBS Breakdown & RAID Risk Register Excel Template
 
-> **中文对照 / Chinese Edition**: [2026复杂项目WBS三级拆解与RAID风险登记册：付费SaaS与免费平替实测](https://hub.aichart.work/compare/project-management-1)  
+> **中文对照 / Chinese Edition**: [2026项目WBS三级拆解与RAID风险登记册Excel模板](https://hub.aichart.work/compare/project-management-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/project-management/) · [中文行业目录](https://hub.aichart.work/industry/project-management) · **Updated**: `2026-12-19`
 
 ## Quick Links & Free Excel Playbooks

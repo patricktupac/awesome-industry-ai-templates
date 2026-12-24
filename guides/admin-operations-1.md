@@ -1,6 +1,6 @@
-# 2026 Admin Ops: Paid SaaS vs Free AI for Transcript to Action Items
+# 2026 Admin Transcript to Action Items: Free AI Prompts
 
-> **中文对照 / Chinese Edition**: [2026行政助理录音转决策待办：付费SaaS与免费平替实测](https://hub.aichart.work/compare/admin-operations-1)  
+> **中文对照 / Chinese Edition**: [2026行政录音转决策待办提示词模板免费AI工具](https://hub.aichart.work/compare/admin-operations-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/admin-operations/) · [中文行业目录](https://hub.aichart.work/industry/admin-operations) · **Updated**: `2026-12-15`
 
 ## Quick Links & Free Excel Playbooks

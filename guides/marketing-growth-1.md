@@ -1,6 +1,6 @@
-# 2026 0-to-1 Product Launch GTM: Paid SaaS vs Free Tools for Budget Split
+# 2026 Product Launch GTM Budget Split: Free Excel & AI Pack
 
-> **中文对照 / Chinese Edition**: [2026新品冷启动种草预算：付费SaaS与免费平替选型评测](https://hub.aichart.work/compare/marketing-growth-1)  
+> **中文对照 / Chinese Edition**: [2026新品冷启动种草预算Excel模板与免费AI工具](https://hub.aichart.work/compare/marketing-growth-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/marketing-growth/) · [中文行业目录](https://hub.aichart.work/industry/marketing-growth) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

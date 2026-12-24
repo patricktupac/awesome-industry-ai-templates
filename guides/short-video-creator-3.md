@@ -1,6 +1,6 @@
-# 2026 Creator Sponsorship Rate Card & Brief Approval: Paid SaaS vs Free Alternatives
+# 2026 Creator Rate Card & Brief Approval: Free AI Templates
 
-> **中文对照 / Chinese Edition**: [2026自媒体商单报价与脚本改稿边界：付费SaaS与免费平替实测](https://hub.aichart.work/compare/short-video-creator-3)  
+> **中文对照 / Chinese Edition**: [2026自媒体商单报价与脚本改稿话术模板](https://hub.aichart.work/compare/short-video-creator-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/short-video-creator/) · [中文行业目录](https://hub.aichart.work/industry/short-video-creator) · **Updated**: `2026-12-11`
 
 ## Quick Links & Free Excel Playbooks

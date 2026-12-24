@@ -1,6 +1,6 @@
-# 2026 K-12 Exam Error Analysis & Review Lesson Plan: Paid SaaS vs Free Alternatives
+# 2026 K-12 Exam Error Analysis Lesson Plan: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026 期中错题归因讲评课：付费SaaS与免费平替实测](https://hub.aichart.work/compare/k12-teachers-4)  
+> **中文对照 / Chinese Edition**: [2026期中错题归因讲评课教案模板与免费AI工具](https://hub.aichart.work/compare/k12-teachers-4)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/k12-teachers/) · [中文行业目录](https://hub.aichart.work/industry/k12-teachers) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

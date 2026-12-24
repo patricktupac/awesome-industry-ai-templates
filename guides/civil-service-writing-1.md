@@ -1,6 +1,6 @@
-# 2026 Annual Department Review & Roadmap: Paid SaaS vs Free AI Tools
+# 2026 Annual Department Review & Roadmap: Free AI Prompts
 
-> **中文对照 / Chinese Edition**: [2026部门年度总结与规划：付费SaaS对比免费AI实操评测](https://hub.aichart.work/compare/civil-service-writing-1)  
+> **中文对照 / Chinese Edition**: [2026部门年度总结与规划提示词模板免费AI工具](https://hub.aichart.work/compare/civil-service-writing-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/civil-service-writing/) · [中文行业目录](https://hub.aichart.work/industry/civil-service-writing) · **Updated**: `2026-12-18`
 
 ## Quick Links & Free Excel Playbooks

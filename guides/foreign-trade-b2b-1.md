@@ -1,6 +1,6 @@
-# 2026 LinkedIn Procurement Director Outreach: Paid SaaS vs Free Alternatives
+# 2026 LinkedIn Procurement Outreach Scripts: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026外贸LinkedIn采购总监开发信：付费SaaS与免费平替实测](https://hub.aichart.work/compare/foreign-trade-b2b-1)  
+> **中文对照 / Chinese Edition**: [2026外贸LinkedIn采购总监开发信话术模板](https://hub.aichart.work/compare/foreign-trade-b2b-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/foreign-trade-b2b/) · [中文行业目录](https://hub.aichart.work/industry/foreign-trade-b2b) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

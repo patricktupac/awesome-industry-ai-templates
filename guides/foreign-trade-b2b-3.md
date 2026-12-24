@@ -1,6 +1,6 @@
-# 2026 B2B Trade Show Lead Grading: Paid SaaS vs Free Open-Source Excel Automation
+# 2026 B2B Trade Show Lead Grading: Free Excel & AI Pack
 
-> **中文对照 / Chinese Edition**: [2026外贸B2B参展获客：商业SaaS vs 开源平替Excel自动化评测](https://hub.aichart.work/compare/foreign-trade-b2b-3)  
+> **中文对照 / Chinese Edition**: [2026外贸B2B参展获客Excel模板与免费AI工具](https://hub.aichart.work/compare/foreign-trade-b2b-3)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/foreign-trade-b2b/) · [中文行业目录](https://hub.aichart.work/industry/foreign-trade-b2b) · **Updated**: `2026-12-14`
 
 ## Quick Links & Free Excel Playbooks

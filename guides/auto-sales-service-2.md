@@ -1,6 +1,6 @@
-# 2026 Auto DCC Lead Revival: Paid SaaS vs Open-Source AI Tested
+# 2026 Auto DCC Lead Revival Scripts & Free AI Tools
 
-> **中文对照 / Chinese Edition**: [2026汽销汽修DCC战败激活：商业SaaS vs 开源平替实测](https://hub.aichart.work/compare/auto-sales-service-2)  
+> **中文对照 / Chinese Edition**: [2026汽销汽修DCC战败客户激活话术模板](https://hub.aichart.work/compare/auto-sales-service-2)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/auto-sales-service/) · [中文行业目录](https://hub.aichart.work/industry/auto-sales-service) · **Updated**: `2026-12-14`
 
 ## Quick Links & Free Excel Playbooks

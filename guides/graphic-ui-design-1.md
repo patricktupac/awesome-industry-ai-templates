@@ -1,6 +1,6 @@
-# 2026 Graphic & Brand Design Brief Tools: Paid SaaS vs Free Alternatives
+# 2026 Graphic & Brand Design Brief Templates: Free AI Tools
 
-> **中文对照 / Chinese Edition**: [2026平面电商设计：治好五彩斑斓的黑，商业SaaS与免费平替选型](https://hub.aichart.work/compare/graphic-ui-design-1)  
+> **中文对照 / Chinese Edition**: [2026平面电商设计需求单模板与免费AI工具](https://hub.aichart.work/compare/graphic-ui-design-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/graphic-ui-design/) · [中文行业目录](https://hub.aichart.work/industry/graphic-ui-design) · **Updated**: `2026-12-14`
 
 ## Quick Links & Free Excel Playbooks

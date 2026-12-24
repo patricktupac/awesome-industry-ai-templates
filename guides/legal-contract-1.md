@@ -1,6 +1,6 @@
-# 2026 Legal Ops Contract Review: Paid SaaS vs Free AI for Vendor MSA/SOW Traps
+# 2026 Contract Review: Free AI Prompts for MSA/SOW Traps
 
-> **中文对照 / Chinese Edition**: [2026 法务合同审查：商业SaaS vs 免费平替十大陷阱排查](https://hub.aichart.work/compare/legal-contract-1)  
+> **中文对照 / Chinese Edition**: [2026法务合同审查十大陷阱排查提示词模板](https://hub.aichart.work/compare/legal-contract-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/legal-contract/) · [中文行业目录](https://hub.aichart.work/industry/legal-contract) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

@@ -1,6 +1,6 @@
-# 2026 Supplier Cost-Down Negotiation: Paid SaaS vs Free Alternatives
+# 2026 Supplier Cost-Down Negotiation Scripts: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026老供应商降本5%-10%议价：付费SaaS与免费平替实测](https://hub.aichart.work/compare/procurement-supply-1)  
+> **中文对照 / Chinese Edition**: [2026老供应商降本议价话术模板与免费AI工具](https://hub.aichart.work/compare/procurement-supply-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/procurement-supply/) · [中文行业目录](https://hub.aichart.work/industry/procurement-supply) · **Updated**: `2026-12-19`
 
 ## Quick Links & Free Excel Playbooks

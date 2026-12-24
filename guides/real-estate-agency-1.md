@@ -1,6 +1,6 @@
-# Real Estate Brokerage 2026: Paid SaaS vs Free AI for 60s Tour Scripts & Urgent Listing Blurbs
+# 2026 Real Estate 60s Tour Scripts & Urgent Listing Copy
 
-> **中文对照 / Chinese Edition**: [2026房产经纪抖音讲房脚本与急售文案：商业SaaS vs 免费平替实测](https://hub.aichart.work/compare/real-estate-agency-1)  
+> **中文对照 / Chinese Edition**: [2026房产经纪抖音讲房脚本与急售文案模板](https://hub.aichart.work/compare/real-estate-agency-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/real-estate-agency/) · [中文行业目录](https://hub.aichart.work/industry/real-estate-agency) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

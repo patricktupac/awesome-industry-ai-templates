@@ -1,6 +1,6 @@
-# 2026 VAT Input Invoice Batch Verification & Anomaly Alerts: Paid SaaS vs Free Alternatives
+# 2026 VAT Invoice Batch Verification: Free Excel & AI Pack
 
-> **中文对照 / Chinese Edition**: [2026增值税进项发票批量查验与异常票预警：商业SaaS与免费平替实测](https://hub.aichart.work/compare/finance-accounting-4)  
+> **中文对照 / Chinese Edition**: [2026增值税进项发票批量查验Excel模板与免费工具](https://hub.aichart.work/compare/finance-accounting-4)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/finance-accounting/) · [中文行业目录](https://hub.aichart.work/industry/finance-accounting) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

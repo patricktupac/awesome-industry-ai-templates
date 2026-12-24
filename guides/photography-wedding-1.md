@@ -1,6 +1,6 @@
-# 2026 Wedding Ceremony Script & Vow AI: Paid SaaS vs Free Alternatives
+# 2026 Wedding Ceremony Script & Vow Prompts: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026婚庆主持词与誓言润色：付费SaaS对比免费平替](https://hub.aichart.work/compare/photography-wedding-1)  
+> **中文对照 / Chinese Edition**: [2026婚庆主持词与誓言润色提示词模板](https://hub.aichart.work/compare/photography-wedding-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/photography-wedding/) · [中文行业目录](https://hub.aichart.work/industry/photography-wedding) · **Updated**: `2026-12-23`
 
 ## Quick Links & Free Excel Playbooks

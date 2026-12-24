@@ -1,6 +1,6 @@
-# 2026 Admin Offsite Run-of-Show & Budget: Paid SaaS vs Free Alternatives
+# 2026 Admin Offsite Run-of-Show & Budget Excel Template
 
-> **中文对照 / Chinese Edition**: [2026行政助理年会倒排期甘特表与预算清单：商业SaaS vs 免费平替实测](https://hub.aichart.work/compare/admin-operations-2)  
+> **中文对照 / Chinese Edition**: [2026行政年会倒排期甘特表与预算清单Excel模板](https://hub.aichart.work/compare/admin-operations-2)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/admin-operations/) · [中文行业目录](https://hub.aichart.work/industry/admin-operations) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

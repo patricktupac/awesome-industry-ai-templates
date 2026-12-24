@@ -1,6 +1,6 @@
-# 2026 K-12 Homeroom: 50 Unique Report Comments - Paid SaaS vs Free AI
+# 2026 K-12 50 Unique Report Comments: Free AI Prompts
 
-> **中文对照 / Chinese Edition**: [2026班主任50份不重样评语：付费SaaS与免费AI平替实测](https://hub.aichart.work/compare/k12-teachers-2)  
+> **中文对照 / Chinese Edition**: [2026班主任50份不重样评语提示词模板免费AI工具](https://hub.aichart.work/compare/k12-teachers-2)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/k12-teachers/) · [中文行业目录](https://hub.aichart.work/industry/k12-teachers) · **Updated**: `2026-12-13`
 
 ## Quick Links & Free Excel Playbooks

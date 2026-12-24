@@ -1,6 +1,6 @@
-# 2026 Airbnb/Booking Listing Copy & Welcome Guide: Paid SaaS vs Free AI Tools
+# 2026 Airbnb Listing Copy & Welcome Guide: Free AI Pack
 
-> **中文对照 / Chinese Edition**: [2026民宿OTA房源文案与入住指南：付费SaaS对比免费平替选型](https://hub.aichart.work/compare/travel-homestay-1)  
+> **中文对照 / Chinese Edition**: [2026民宿OTA房源文案与入住指南模板](https://hub.aichart.work/compare/travel-homestay-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/travel-homestay/) · [中文行业目录](https://hub.aichart.work/industry/travel-homestay) · **Updated**: `2026-12-23`
 
 ## Quick Links & Free Excel Playbooks

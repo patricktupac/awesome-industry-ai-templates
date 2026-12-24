@@ -1,6 +1,6 @@
-# 2026 K-12 Lesson Plan & Tiered Exit-Ticket Quiz: Paid SaaS vs Free Alternatives
+# 2026 K-12 Lesson Plan & Tiered Quiz: Free AI Templates
 
-> **中文对照 / Chinese Edition**: [2026 K-12教师公开课教案与分层随堂练：付费SaaS与免费平替实测](https://hub.aichart.work/compare/k12-teachers-1)  
+> **中文对照 / Chinese Edition**: [2026教师公开课教案与分层随堂练Excel模板](https://hub.aichart.work/compare/k12-teachers-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/k12-teachers/) · [中文行业目录](https://hub.aichart.work/industry/k12-teachers) · **Updated**: `2026-12-13`
 
 ## Quick Links & Free Excel Playbooks

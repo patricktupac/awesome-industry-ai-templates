@@ -1,6 +1,6 @@
-# 2026 Cafe Delivery Negative Review Reply: Paid SaaS vs Free AI Tools
+# 2026 Cafe Delivery Negative Review Replies: Free AI Prompts
 
-> **中文对照 / Chinese Edition**: [2026茶饮外卖差评归因回复：付费SaaS与免费平替实测](https://hub.aichart.work/compare/catering-restaurant-5)  
+> **中文对照 / Chinese Edition**: [2026茶饮外卖差评归因回复话术模板免费AI工具](https://hub.aichart.work/compare/catering-restaurant-5)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/catering-restaurant/) · [中文行业目录](https://hub.aichart.work/industry/catering-restaurant) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

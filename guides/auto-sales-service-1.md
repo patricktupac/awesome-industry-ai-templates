@@ -1,6 +1,6 @@
-# 2026 Auto Showroom Battlecard: Paid SaaS vs Free Alternatives Tested
+# 2026 Auto Showroom Battlecard Templates: Free AI Tools
 
-> **中文对照 / Chinese Edition**: [2026汽销门店竞品对比卡：付费SaaS与免费平替实测](https://hub.aichart.work/compare/auto-sales-service-1)  
+> **中文对照 / Chinese Edition**: [2026汽销门店竞品对比卡话术模板与免费AI工具](https://hub.aichart.work/compare/auto-sales-service-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/auto-sales-service/) · [中文行业目录](https://hub.aichart.work/industry/auto-sales-service) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

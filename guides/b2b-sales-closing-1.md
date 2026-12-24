@@ -1,6 +1,6 @@
-# 2026 First-Call SPIN Discovery for C-Level Buyers: Paid SaaS vs Free Alternatives
+# 2026 C-Level SPIN Discovery Scripts: Free AI Prompt Pack
 
-> **中文对照 / Chinese Edition**: [2026大客户首访SPIN破冰：付费SaaS与免费平替选型评测](https://hub.aichart.work/compare/b2b-sales-closing-1)  
+> **中文对照 / Chinese Edition**: [2026大客户首访SPIN破冰话术模板与免费AI工具](https://hub.aichart.work/compare/b2b-sales-closing-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/b2b-sales-closing/) · [中文行业目录](https://hub.aichart.work/industry/b2b-sales-closing) · **Updated**: `2026-12-18`
 
 ## Quick Links & Free Excel Playbooks

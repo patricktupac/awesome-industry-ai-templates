@@ -1,6 +1,6 @@
-# 2026 Salon Xiaohongshu Local Post Copy: Paid SaaS vs Free Alternatives
+# 2026 Salon Xiaohongshu Local Post Copy: Free AI Templates
 
-> **中文对照 / Chinese Edition**: [2026美业小红书同城爆款标题与合规种草文案：付费SaaS对比免费平替](https://hub.aichart.work/compare/beauty-local-store-1)  
+> **中文对照 / Chinese Edition**: [2026美业小红书同城爆款标题与合规种草话术模板](https://hub.aichart.work/compare/beauty-local-store-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/beauty-local-store/) · [中文行业目录](https://hub.aichart.work/industry/beauty-local-store) · **Updated**: `2026-12-17`
 
 ## Quick Links & Free Excel Playbooks

@@ -1,6 +1,6 @@
-# 2026 JD Drafting & Resume Screening: Paid SaaS vs Free AI Tools
+# 2026 JD Drafting & Resume Screening: Free AI Prompt Pack
 
-> **中文对照 / Chinese Edition**: [2026招聘JD与简历筛选：付费SaaS vs 免费AI工具选型评测](https://hub.aichart.work/compare/hr-recruitment-1)  
+> **中文对照 / Chinese Edition**: [2026招聘JD与简历筛选提示词模板免费AI工具](https://hub.aichart.work/compare/hr-recruitment-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/hr-recruitment/) · [中文行业目录](https://hub.aichart.work/industry/hr-recruitment) · **Updated**: `2026-12-18`
 
 ## Quick Links & Free Excel Playbooks

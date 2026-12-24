@@ -1,6 +1,6 @@
-# 2026 8D Report Software: Paid SaaS vs Free Alternatives for Factories
+# 2026 Factory 8D Report Templates: Free Excel & AI Tools
 
-> **中文对照 / Chinese Edition**: [2026制造业8D报告选型：商业SaaS与免费平替实测](https://hub.aichart.work/compare/manufacturing-factory-1)  
+> **中文对照 / Chinese Edition**: [2026制造业8D报告Excel模板与免费AI工具](https://hub.aichart.work/compare/manufacturing-factory-1)  
 > **Industry Hub**: [English Directory](https://global.aichart.work/industry/manufacturing-factory/) · [中文行业目录](https://hub.aichart.work/industry/manufacturing-factory) · **Updated**: `2026-12-22`
 
 ## Quick Links & Free Excel Playbooks
