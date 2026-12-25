@@ -1,6 +1,6 @@
 # Awesome Industry AI Alternatives & Excel Templates (2026)
 
-Curated, live-verified **free & permissive open-source AI replacements** (`MIT` / `Apache-2.0` / `BSD`), **editable Excel business worksheets**, and **64+ fill-in-the-blank production prompts** across **36 traditional industries** (**57 playbooks**, updated `2026-12-25`).
+Curated, live-verified **free & permissive open-source AI replacements** (`MIT` / `Apache-2.0` / `BSD`), **editable Excel business worksheets**, and **64+ fill-in-the-blank production prompts** across **36 traditional industries** (**60 playbooks**, updated `2026-12-25`).
 
 - **English Portal & Free `.ZIP` Excel Workbooks**: https://global.aichart.work/
 - **中文站（传统行业免费 AI 平替 + Excel 业务底表 / 夸克网盘直存）**: https://hub.aichart.work/
@@ -23,6 +23,7 @@ Curated, live-verified **free & permissive open-source AI replacements** (`MIT` 
 ### agri-specialty · agri-specialty ([EN Hub](https://global.aichart.work/industry/agri-specialty/) | [中文专题](https://hub.aichart.work/industry/agri-specialty))
 
 - **[2026 Origin-Story Harvest Scripts: Free AI Prompt Pack](guides/agri-specialty-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/agri-specialty-1/) · [Free `.zip`](https://global.aichart.work/files/agri-specialty-1-en-pack.zip) · [中文版：《2026农特产溯源口播稿话术模板与免费AI工具》](https://hub.aichart.work/compare/agri-specialty-1) (`65 prompts`)
+- **[Perishable Fruit Damage Claim SOP & Repeat-Order Coupons: Free AI Tools + Excel Templates (2026)](guides/agri-specialty-2.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/agri-specialty-2/) · [Free `.zip`](https://global.aichart.work/files/agri-specialty-2-en-pack.zip) · [中文版：《2026 生鲜水果磕碰理赔秒回SOP：免费AI工具与Excel台账模板》](https://hub.aichart.work/compare/agri-specialty-2) (`65 prompts`)
 
 ### auto-sales-service · auto-sales-service ([EN Hub](https://global.aichart.work/industry/auto-sales-service/) | [中文专题](https://hub.aichart.work/industry/auto-sales-service))
 
@@ -36,6 +37,7 @@ Curated, live-verified **free & permissive open-source AI replacements** (`MIT` 
 ### beauty-local-store · beauty-local-store ([EN Hub](https://global.aichart.work/industry/beauty-local-store/) | [中文专题](https://hub.aichart.work/industry/beauty-local-store))
 
 - **[2026 Salon Xiaohongshu Local Post Copy: Free AI Templates](guides/beauty-local-store-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/beauty-local-store-1/) · [Free `.zip`](https://global.aichart.work/files/beauty-local-store-1-en-pack.zip) · [中文版：《2026美业小红书同城爆款标题与合规种草话术模板》](https://hub.aichart.work/compare/beauty-local-store-1) (`65 prompts`)
+- **[Beauty Salon 1/3/7/30-Day Client Care Templates & Free AI Tools (2026)](guides/beauty-local-store-2.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/beauty-local-store-2/) · [Free `.zip`](https://global.aichart.work/files/beauty-local-store-2-en-pack.zip) · [中文版：《2026 美业养生私域回访话术：免费AI平替与Excel台账模板》](https://hub.aichart.work/compare/beauty-local-store-2) (`66 prompts`)
 
 ### catering-restaurant · catering-restaurant ([EN Hub](https://global.aichart.work/industry/catering-restaurant/) | [中文专题](https://hub.aichart.work/industry/catering-restaurant))
 
@@ -157,6 +159,7 @@ Curated, live-verified **free & permissive open-source AI replacements** (`MIT` 
 ### real-estate-agency · real-estate-agency ([EN Hub](https://global.aichart.work/industry/real-estate-agency/) | [中文专题](https://hub.aichart.work/industry/real-estate-agency))
 
 - **[2026 Real Estate 60s Tour Scripts & Urgent Listing Copy](guides/real-estate-agency-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/real-estate-agency-1/) · [Free `.zip`](https://global.aichart.work/files/real-estate-agency-1-en-pack.zip) · [中文版：《2026房产经纪抖音讲房脚本与急售文案模板》](https://hub.aichart.work/compare/real-estate-agency-1) (`64 prompts`)
+- **[Real Estate Objection Scripts: Free CRM Alternatives & Excel (2026)](guides/real-estate-agency-2.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/real-estate-agency-2/) · [Free `.zip`](https://global.aichart.work/files/real-estate-agency-2-en-pack.zip) · [中文版：《2026 房产经纪抗性话术：Follow Up Boss 免费平替与 Excel 台账模板》](https://hub.aichart.work/compare/real-estate-agency-2) (`66 prompts`)
 
 ### short-video-creator · short-video-creator ([EN Hub](https://global.aichart.work/industry/short-video-creator/) | [中文专题](https://hub.aichart.work/industry/short-video-creator))
 
