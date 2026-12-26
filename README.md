@@ -1,6 +1,6 @@
 # Awesome Industry AI Alternatives & Excel Templates (2026)
 
-Curated, live-verified **free business templates, formula-powered Excel / Google Sheets workbooks**, and **open-source / free software comparisons** across **36 industries** (**60 playbooks**, updated `2026-12-26`).
+Curated, live-verified **free business templates, formula-powered Excel / Google Sheets workbooks**, and **open-source / free software comparisons** across **36 industries** (**63 playbooks**, updated `2026-12-26`).
 
 - **English Portal & Free `.ZIP` Excel Workbooks**: https://global.aichart.work/
 - **中文站（免费自动核算 Excel 台账与行业模板库 / 夸克网盘直存）**: https://hub.aichart.work/
@@ -100,6 +100,7 @@ Curated, live-verified **free business templates, formula-powered Excel / Google
 ### hr-recruitment · hr-recruitment ([EN Hub](https://global.aichart.work/industry/hr-recruitment/) | [中文专题](https://hub.aichart.work/industry/hr-recruitment))
 
 - **[2026 JD Drafting & Resume Screening: Free AI Prompt Pack](guides/hr-recruitment-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/hr-recruitment-1/) · [Free `.zip`](https://global.aichart.work/files/hr-recruitment-1-en-pack.zip) · [中文版：《2026招聘JD与简历筛选提示词模板免费AI工具》](https://hub.aichart.work/compare/hr-recruitment-1) (`65 prompts`)
+- **[STAR Interview Question Bank & Background Check Excel Template (2026)](guides/hr-recruitment-2.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/hr-recruitment-2/) · [Free `.zip`](https://global.aichart.work/files/hr-recruitment-2-en-pack.zip) · [中文版：《2026 STAR面试追问题库与背调核查表：免费AI平替与Excel模板》](https://hub.aichart.work/compare/hr-recruitment-2) (`64 prompts`)
 
 ### insurance-advisor · insurance-advisor ([EN Hub](https://global.aichart.work/industry/insurance-advisor/) | [中文专题](https://hub.aichart.work/industry/insurance-advisor))
 
@@ -119,6 +120,7 @@ Curated, live-verified **free business templates, formula-powered Excel / Google
 ### legal-contract · legal-contract ([EN Hub](https://global.aichart.work/industry/legal-contract/) | [中文专题](https://hub.aichart.work/industry/legal-contract))
 
 - **[2026 Contract Review: Free AI Prompts for MSA/SOW Traps](guides/legal-contract-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/legal-contract-1/) · [Free `.zip`](https://global.aichart.work/files/legal-contract-1-en-pack.zip) · [中文版：《2026法务合同审查十大陷阱排查提示词模板》](https://hub.aichart.work/compare/legal-contract-1) (`65 prompts`)
+- **[Free Payment Demand Letter Template & AI Tools (2026)](guides/legal-contract-2.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/legal-contract-2/) · [Free `.zip`](https://global.aichart.work/files/legal-contract-2-en-pack.zip) · [中文版：《2026 逾期欠款催款函起草：免费AI平替与证据清单Excel模板》](https://hub.aichart.work/compare/legal-contract-2) (`65 prompts`)
 
 ### logistics-freight · logistics-freight ([EN Hub](https://global.aichart.work/industry/logistics-freight/) | [中文专题](https://hub.aichart.work/industry/logistics-freight))
 
@@ -131,6 +133,7 @@ Curated, live-verified **free business templates, formula-powered Excel / Google
 ### marketing-growth · marketing-growth ([EN Hub](https://global.aichart.work/industry/marketing-growth/) | [中文专题](https://hub.aichart.work/industry/marketing-growth))
 
 - **[2026 Product Launch GTM Budget Split: Free Excel & AI Pack](guides/marketing-growth-1.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/marketing-growth-1/) · [Free `.zip`](https://global.aichart.work/files/marketing-growth-1-en-pack.zip) · [中文版：《2026新品冷启动种草预算Excel模板与免费AI工具》](https://hub.aichart.work/compare/marketing-growth-1) (`64 prompts`)
+- **[Competitor Ad Teardown Excel Template & Free Similarweb Alternatives (2026)](guides/marketing-growth-2.md)** — [Live Matrix (EN)](https://global.aichart.work/compare/marketing-growth-2/) · [Free `.zip`](https://global.aichart.work/files/marketing-growth-2-en-pack.zip) · [中文版：《2026 竞品爆款内容逆向拆解：Similarweb 免费平替与投放台账模板》](https://hub.aichart.work/compare/marketing-growth-2) (`65 prompts`)
 
 ### novel-story-promo · novel-story-promo ([EN Hub](https://global.aichart.work/industry/novel-story-promo/) | [中文专题](https://hub.aichart.work/industry/novel-story-promo))
 
