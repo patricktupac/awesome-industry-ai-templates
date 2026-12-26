@@ -1,14 +1,14 @@
 # Awesome Industry AI Alternatives & Excel Templates (2026)
 
-Curated, live-verified **free & permissive open-source AI replacements** (`MIT` / `Apache-2.0` / `BSD`), **editable Excel business worksheets**, and **64+ fill-in-the-blank production prompts** across **36 traditional industries** (**60 playbooks**, updated `2026-12-25`).
+Curated, live-verified **free business templates, formula-powered Excel / Google Sheets workbooks**, and **open-source / free software comparisons** across **36 industries** (**60 playbooks**, updated `2026-12-26`).
 
 - **English Portal & Free `.ZIP` Excel Workbooks**: https://global.aichart.work/
-- **中文站（传统行业免费 AI 平替 + Excel 业务底表 / 夸克网盘直存）**: https://hub.aichart.work/
+- **中文站（免费自动核算 Excel 台账与行业模板库 / 夸克网盘直存）**: https://hub.aichart.work/
 - **XML Sitemaps**: [Global Sitemap](https://global.aichart.work/sitemap.xml) · [中文站 Sitemap](https://hub.aichart.work/sitemap.xml)
 
 ---
 
-## Playbooks by Industry / 按行业分类目录
+## Playbooks & Templates by Industry / 按行业分类目录
 
 ### academic-research · academic-research ([EN Hub](https://global.aichart.work/industry/academic-research/) | [中文专题](https://hub.aichart.work/industry/academic-research))
 
